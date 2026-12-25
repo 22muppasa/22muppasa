@@ -1,16 +1,34 @@
 # ![Sashank Muppaneni | Computer Science at UIUC, class of 2029](assets/profile-header.svg)
 
-I’m a computer science student at UIUC, graduating in May 2029. I like building systems where I can measure what happens under load, after a crash, or on a new dataset.
+**CS at UIUC · Backend systems, distributed infrastructure, and applied ML**
 
-## Selected engineering work
+[Portfolio](https://22muppasa.github.io/smportfolio/) · [LinkedIn](https://www.linkedin.com/in/sashank-muppaneni-5926b422)
 
-| Project | What to look at |
+I build software where I can see what happens under load, after a crash, and when real data doesn't fit the happy path. My current work spans durable job execution, information retrieval, speech processing and full-stack applications. Expected graduation: May 2029.
+
+## Systems & infrastructure
+
+| Project | Engineering focus | Evidence |
+| :--- | :--- | :--- |
+| **[QueueForge](https://github.com/22muppasa/queueforge)** | PostgreSQL-backed distributed job queue, worker leases, fencing, retries and idempotency | [Crash-recovery demonstration](https://github.com/22muppasa/queueforge#crash-recovery-proof): in one fault-injection run, the worker executed twice but produced one durable demo effect. |
+| **[CampusIndex](https://github.com/22muppasa/CampusIndex)** | Dependency-free Java 21 search engine, BM25, prefix trie, typo correction and snapshots | [Benchmark](https://github.com/22muppasa/CampusIndex#verified-benchmark): 2.0 ms p95 warm loopback HTTP queries on a 50,000-document synthetic corpus. |
+
+## Applied ML & data
+
+| Project | What I built |
 | :--- | :--- |
-| **[QueueForge](https://github.com/22muppasa/queueforge)** · Distributed systems | A PostgreSQL job queue with worker leases, retries, and crash recovery. In one fault-injection run, a job executed twice but produced one durable effect in the demo sink. [See the crash test](https://github.com/22muppasa/queueforge#crash-recovery-proof). |
-| **[CampusIndex](https://github.com/22muppasa/CampusIndex)** · Search | A dependency-free Java 21 search engine with BM25 ranking, autocomplete, and typo correction. Warm loopback HTTP queries measured **2.0 ms p95** on a **50,000-document synthetic corpus**. [See the benchmark](https://github.com/22muppasa/CampusIndex#verified-benchmark). |
-| **[Disaster Tweet Triage](https://github.com/22muppasa/natural_disaster_ml_tweet_analyzer)** · Applied ML | A TF-IDF and logistic regression classifier with priority scoring, a FastAPI backend, and a Leaflet map. [See the system documentation](https://github.com/22muppasa/natural_disaster_ml_tweet_analyzer/blob/main/FINAL_SYSTEM_DOCUMENTATION.md). |
+| **[Disaster Tweet Triage](https://github.com/22muppasa/DisasterTweetAnalyzer)** | TF-IDF and logistic regression classification, priority scoring, FastAPI and a Leaflet incident map. [System documentation](https://github.com/22muppasa/DisasterTweetAnalyzer/blob/main/FINAL_SYSTEM_DOCUMENTATION.md). |
+| **[Babel](https://github.com/22muppasa/babel)** | Browser-based speech-processing prototype: Django REST, local Whisper transcription, audio preprocessing, external translation and speech synthesis. |
+| **[RecipeRecommender](https://github.com/22muppasa/RecipeRecommender)** | Flask/React ingredient search with progressive dataset ingestion, an inverted index and weighted ingredient ranking. |
 
-**Current interests:** backend reliability, search infrastructure, and running AI models locally.  
-**Tools I reach for:** TypeScript, PostgreSQL, Java, Python, and C++.
+## Product & web design
 
-[Connect on LinkedIn](https://www.linkedin.com/in/sashank-muppaneni-5926b422)
+**[Wick n' Ore](https://github.com/22muppasa/Wick-n-Ore)** — restaurant website concept created for my XPerience consulting work, with React, motion, parallax and a component-based landing page.
+
+## What I'm exploring next
+
+Reliable agent orchestration and local model-serving infrastructure — with an emphasis on state, scheduling, recovery and resource constraints, not just model API calls.
+
+**Languages:** TypeScript, Python, Java, C++  
+**Systems:** PostgreSQL, REST APIs, Docker, distributed job execution  
+**Applied ML:** scikit-learn, Whisper, text classification and information retrieval
