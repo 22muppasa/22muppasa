@@ -25,6 +25,8 @@ I build software where I can see what happens under load, after a crash, and whe
 
 **[Wick n' Ore](https://github.com/22muppasa/Wick-n-Ore)** — restaurant website concept created for my XPerience consulting work, with React, motion, parallax and a component-based landing page.
 
+**[WTM — What's the Move?](https://github.com/22muppasa/wtm)** — Expo/TypeScript activity-discovery prototype with a local demo, capture and ratings flow, and shared domain/state interfaces. The future Supabase schema is separate from the current local demo.
+
 ## What I'm exploring next
 
 Reliable agent orchestration and local model-serving infrastructure — with an emphasis on state, scheduling, recovery and resource constraints, not just model API calls.
