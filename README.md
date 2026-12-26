@@ -1,36 +1,35 @@
-# ![Sashank Muppaneni | Computer Science at UIUC, class of 2029](assets/profile-header.svg)
+![Sashank Muppaneni · Software engineering and design · Computer Science at UIUC · May 2029](assets/profile-header.svg)
 
-**CS at UIUC · Backend systems, distributed infrastructure, and applied ML**
+I’m **Sashank**, a computer science student at the University of Illinois Urbana-Champaign, graduating in May 2029. I build distributed systems and search tools, train classifiers, and design the interfaces people use to explore them.
 
-[Portfolio](https://22muppasa.github.io/smportfolio/) · [LinkedIn](https://www.linkedin.com/in/sashank-muppaneni-5926b422)
+[**Interactive portfolio**](https://22muppasa.github.io/smportfolio/) · [Website gallery](Web-design.md) · [LinkedIn](https://www.linkedin.com/in/sashank-muppaneni-5926b422) · [Email](mailto:sashank.muppaneni@gmail.com)
 
-I build software where I can see what happens under load, after a crash, and when real data doesn't fit the happy path. My current work spans durable job execution, information retrieval, speech processing and full-stack applications. Expected graduation: May 2029.
+## Selected work
 
-## Systems & infrastructure
+| Software engineering | Web & product design |
+| --- | --- |
+| **[QueueForge](https://github.com/22muppasa/queueforge)** · A worker died after writing its result. [Two executions left one durable effect](https://github.com/22muppasa/queueforge/blob/main/evidence/recovery-proof.md) in the recovery test. | **[Stellar Aerospace](https://stellaraero.netlify.app/)** · Launch footage and large typography introduce a mission, with navigation to milestones and future projects. |
+| **[CampusIndex](https://github.com/22muppasa/CampusIndex)** · Java 21 search with BM25 and typo correction. [1.956 ms p95](https://github.com/22muppasa/CampusIndex/blob/main/benchmarks/latest.md) for warm loopback HTTP on 50,000 synthetic documents. | **[The Brew Barn](https://thebrewbarn.netlify.app/)** · A BPA storefront concept with a [React menu, cart and rewards flow](https://github.com/22muppasa/BrewBarnBPA2025). |
+| **[GlucoGuard](GlucoGuard.md)** · React, FastAPI and a neural classifier. [Try a synthetic decision threshold](https://22muppasa.github.io/smportfolio/#glucoguard). Educational prototype, private source. | **[NECS 2026](https://necs2026.netlify.app/)** · Esports event simulation with team pages, schedules and replay navigation. |
 
-| Project | Engineering focus | Evidence |
-| :--- | :--- | :--- |
-| **[QueueForge](https://github.com/22muppasa/queueforge)** | PostgreSQL-backed distributed job queue, worker leases, fencing, retries and idempotency | [Crash-recovery demonstration](https://github.com/22muppasa/queueforge#crash-recovery-proof): in one fault-injection run, the worker executed twice but produced one durable demo effect. |
-| **[CampusIndex](https://github.com/22muppasa/CampusIndex)** | Dependency-free Java 21 search engine, BM25, prefix trie, typo correction and snapshots | [Benchmark](https://github.com/22muppasa/CampusIndex#verified-benchmark): 2.0 ms p95 warm loopback HTTP queries on a 50,000-document synthetic corpus. |
+[<img src="assets/stellaraero.jpg" width="49%" alt="Stellar Aerospace website">](https://stellaraero.netlify.app/) [<img src="assets/thebrewbarn.jpg" width="49%" alt="The Brew Barn storefront">](https://thebrewbarn.netlify.app/)
 
-## Applied ML & data
+## Applied ML & product engineering
 
-| Project | What I built |
-| :--- | :--- |
-| **[Disaster Tweet Triage](https://github.com/22muppasa/DisasterTweetAnalyzer)** | TF-IDF and logistic regression classification, priority scoring, FastAPI and a Leaflet incident map. [System documentation](https://github.com/22muppasa/DisasterTweetAnalyzer/blob/main/FINAL_SYSTEM_DOCUMENTATION.md). |
-| **[Babel](https://github.com/22muppasa/babel)** | Browser-based speech-processing prototype: Django REST, local Whisper transcription, audio preprocessing, external translation and speech synthesis. |
-| **[RecipeRecommender](https://github.com/22muppasa/RecipeRecommender)** | Flask/React ingredient search with progressive dataset ingestion, an inverted index and weighted ingredient ranking. |
+- **[Disaster Tweet Triage](https://github.com/22muppasa/DisasterTweetAnalyzer)** · A simulated review queue with text classification, priority scoring and a Leaflet map. [Model limitations](https://github.com/22muppasa/DisasterTweetAnalyzer/blob/main/MODEL.md).
+- **[Babel](https://github.com/22muppasa/babel)** · Browser audio capture, Django REST, server-side Whisper transcription and external translation and speech synthesis.
+- **[RecipeRecommender](https://github.com/22muppasa/RecipeRecommender)** · Progressive dataset ingestion and weighted ingredient search in Flask and React.
+- **[What’s the Move?](https://github.com/22muppasa/wtm)** · An Expo prototype with local data. [Ranking tests](https://github.com/22muppasa/wtm/blob/main/tests/engine.test.ts) explore what happens when one person dislikes a group’s favorite activity.
+- **[Wick n’ Ore](https://github.com/22muppasa/Wick-n-Ore)** · Restaurant concept for XPerience consulting, with scroll parallax and Framer Motion. [More design work](Web-design.md).
 
-## Product & web design
+## Engineering notes
 
-**[Wick n' Ore](https://github.com/22muppasa/Wick-n-Ore)** — restaurant website concept created for my XPerience consulting work, with React, motion, parallax and a component-based landing page.
+[Why accepted jobs can outpace completed jobs](https://22muppasa.github.io/smportfolio/#queueforge) · [How CampusIndex ranks results](https://github.com/22muppasa/CampusIndex/blob/main/docs/ALGORITHMS.md) · [Where data leakage can enter a model search](GlucoGuard.md)
 
-**[WTM — What's the Move?](https://github.com/22muppasa/wtm)** — Expo/TypeScript activity-discovery prototype with a local demo, capture and ratings flow, and shared domain/state interfaces. The future Supabase schema is separate from the current local demo.
+I’m exploring scheduling and recovery for agent workloads and local model serving. Outside my projects, I’ve led four coding camps for more than 50 students.
 
-## What I'm exploring next
+**Systems** · TypeScript, Node.js, PostgreSQL, Java, Docker
 
-Reliable agent orchestration and local model-serving infrastructure — with an emphasis on state, scheduling, recovery and resource constraints, not just model API calls.
+**Data** · Python, scikit-learn, Whisper, FastAPI
 
-**Languages:** TypeScript, Python, Java, C++  
-**Systems:** PostgreSQL, REST APIs, Docker, distributed job execution  
-**Applied ML:** scikit-learn, Whisper, text classification and information retrieval
+**Interfaces** · React, Expo, CSS, interaction design
