@@ -1,18 +1,24 @@
 ![Sashank Muppaneni · Software engineering and design · Computer Science at UIUC · May 2029](assets/profile-header.svg)
 
-I’m **Sashank**, a computer science student at the University of Illinois Urbana-Champaign, graduating in May 2029. I build distributed systems and search tools, train classifiers, and design the interfaces people use to explore them.
+I’m **Sashank**, a computer science student at the University of Illinois Urbana-Champaign, graduating in May 2029. I’m looking for software engineering internships. I build backend systems and design the interfaces that let people inspect how they work.
 
-[**Interactive portfolio**](https://22muppasa.github.io/smportfolio/) · [Website gallery](Web-design.md) · [LinkedIn](https://www.linkedin.com/in/sashank-muppaneni-5926b422) · [Email](mailto:sashank.muppaneni@gmail.com)
+[**Interactive portfolio**](https://22muppasa.github.io/smportfolio/) · [**Résumé (PDF)**](https://22muppasa.github.io/smportfolio/Sashank-Muppaneni-Resume.pdf) · [Website gallery](Web-design.md) · [LinkedIn](https://www.linkedin.com/in/sashank-muppaneni-5926b422b/) · [Email](mailto:sashank.muppaneni@gmail.com)
 
 ## Selected work
 
 | Software engineering | Web & product design |
 | --- | --- |
-| **[QueueForge](https://github.com/22muppasa/queueforge)** · A worker died after writing its result. [Two executions left one durable effect](https://github.com/22muppasa/queueforge/blob/main/evidence/recovery-proof.md) in the recovery test. | **[Stellar Aerospace](https://stellaraero.netlify.app/)** · Launch footage and large typography introduce a mission, with navigation to milestones and future projects. |
-| **[CampusIndex](https://github.com/22muppasa/CampusIndex)** · Java 21 search with BM25 and typo correction. [1.956 ms p95](https://github.com/22muppasa/CampusIndex/blob/main/benchmarks/latest.md) for warm loopback HTTP on 50,000 synthetic documents. | **[The Brew Barn](https://thebrewbarn.netlify.app/)** · A BPA storefront concept with a [React menu, cart and rewards flow](https://github.com/22muppasa/BrewBarnBPA2025). |
+| **[QueueForge](https://github.com/22muppasa/queueforge)** · A PostgreSQL job queue with [approval checkpoints](https://github.com/22muppasa/queueforge/blob/main/docs/workflows.md). [Two executions left one durable effect](https://github.com/22muppasa/queueforge/blob/main/evidence/recovery-proof.md) after a worker crash. | **[Stellar Aerospace](https://stellaraero.netlify.app/)** · Launch footage and large typography introduce a mission, with navigation to milestones and future projects. |
+| **[CampusIndex](https://github.com/22muppasa/CampusIndex)** · Java 21 search with BM25 and typo correction. [1.956 ms p95](https://github.com/22muppasa/CampusIndex/blob/main/benchmarks/latest.md) for warm local HTTP on 50,000 synthetic documents. [24 ranking cases](https://github.com/22muppasa/CampusIndex/blob/main/benchmarks/relevance.md). | **[The Brew Barn](https://thebrewbarn.netlify.app/)** · A BPA storefront concept with a [React menu, cart and rewards flow](https://github.com/22muppasa/BrewBarnBPA2025). |
 | **[GlucoGuard](https://github.com/22muppasa/GlucoGuard-ML)** · A neural classifier trained from a 100,000-row CSV and served with FastAPI. [Explore precision and recall](https://22muppasa.github.io/smportfolio/#glucoguard). [Model notes](GlucoGuard.md). | **[NECS 2026](https://necs2026.netlify.app/)** · Esports event simulation with team pages, schedules and replay navigation. |
 
 [<img src="assets/stellaraero.jpg" width="49%" alt="Stellar Aerospace website">](https://stellaraero.netlify.app/) [<img src="assets/thebrewbarn.jpg" width="49%" alt="The Brew Barn storefront">](https://thebrewbarn.netlify.app/)
+
+## Experience & recognition
+
+- **XPerience Coding · President of Business** — Built a TypeScript operations platform for accounts, camp administration, messaging and project tracking. Led four camps for 50+ students and advised local businesses on web design.
+- **[CLAIRE · Robotics](Projects.md#claire)** — Patient and operator interfaces, voice commands and robot navigation. The team placed in the national top 100 of Samsung Solve for Tomorrow and received a $10,500 award.
+- **Business Professionals of America** — Top 10 national finalist in UI/UX Design in 2025. [Explore four website concepts](Web-design.md).
 
 ## Backend, ML & product engineering
 
@@ -20,7 +26,7 @@ I’m **Sashank**, a computer science student at the University of Illinois Urba
 
 - **[Disaster Tweet Triage](https://github.com/22muppasa/DisasterTweetAnalyzer)** · A simulated review queue with text classification, priority scoring and a Leaflet map. [Model limitations](https://github.com/22muppasa/DisasterTweetAnalyzer/blob/main/MODEL.md).
 - **[Babel](https://github.com/22muppasa/babel)** · Browser audio capture, Django REST, server-side Whisper transcription and external translation and speech synthesis.
-- **[RecipeRecommender](https://github.com/22muppasa/RecipeRecommender)** · Progressive dataset ingestion and weighted ingredient search in Flask and React.
+- **[RecipeRecommender](https://github.com/22muppasa/RecipeRecommender)** · Progressive dataset ingestion and weighted ingredient search in Flask and React. [Warm search benchmark](https://github.com/22muppasa/RecipeRecommender/blob/main/backend/benchmark_search.py).
 - **[What’s the Move?](https://github.com/22muppasa/wtm)** · An Expo prototype with local data. [Ranking tests](https://github.com/22muppasa/wtm/blob/main/tests/engine.test.ts) explore what happens when one person dislikes a group’s favorite activity.
 - **[Wick n’ Ore](https://github.com/22muppasa/Wick-n-Ore)** · Restaurant concept for XPerience consulting, with scroll parallax and Framer Motion. [More design work](Web-design.md).
 
@@ -28,7 +34,7 @@ I’m **Sashank**, a computer science student at the University of Illinois Urba
 
 [Why accepted jobs can outpace completed jobs](https://22muppasa.github.io/smportfolio/#queueforge) · [How CampusIndex ranks results](https://github.com/22muppasa/CampusIndex/blob/main/docs/ALGORITHMS.md) · [How I evaluated GlucoGuard](GlucoGuard.md)
 
-I’m exploring scheduling and recovery for agent workloads and local model serving. Outside my projects, I’ve led four coding camps for more than 50 students.
+[Replaying an approved workflow](https://github.com/22muppasa/queueforge/blob/main/evidence/workflow-history.json) · [What changes without lab measurements](https://github.com/22muppasa/GlucoGuard-ML#how-much-do-the-lab-measurements-matter) · [Grayscale ResNet18 and Grad-CAM](Projects.md#ct-image-classification)
 
 **Systems** · TypeScript, Node.js, PostgreSQL, Java, Docker
 
