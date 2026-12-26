@@ -28,30 +28,8 @@ These are public interface previews. The walkthroughs focus on design decisions 
 
 [![Workflow Whisperer home page](assets/workflowwhisperer.jpg)](https://workflowwhisperer.netlify.app/)
 
-## [Group Governor](https://groupgovernor.netlify.app/)
+## [Wick n’ Ore](https://wick-n-ore-five.vercel.app/)
 
-**Student teams · Interface prototype** · From the landing page, a project dashboard leads to a creation dialog. The prototype explores the interaction before adding persistent collaboration.
+**Hospitality · Restaurant concept** · The menu, carryout and reservation paths sit above the photography. Scroll parallax and text animation introduce the venue. [View the React implementation](https://github.com/22muppasa/Wick-n-Ore).
 
-[![Group Governor home page](assets/groupgovernor.jpg)](https://groupgovernor.netlify.app/)
-
-## [edXSpark](https://skillspark.netlify.app/)
-
-**Education · Course discovery** · Course and program navigation separates a quick search for one class from exploring a longer learning path.
-
-[![edXSpark home page](assets/skillspark.jpg)](https://skillspark.netlify.app/)
-
-## [HealingHarmony](https://healingharmony.netlify.app/)
-
-**Music · Community website** · The home page leads with the volunteer ensemble’s purpose. Booking and member sign-in give organizers and performers distinct routes.
-
-[![HealingHarmony home page](assets/healingharmony.jpg)](https://healingharmony.netlify.app/)
-
-## [Rhytherm](https://rhythermdemo.netlify.app/)
-
-**Product storytelling · Concept** · The design moves from the transport problem to a temperature-control concept. This is a presentation of the idea, without claims of clinical performance.
-
-[![Rhytherm home page](assets/rhythermdemo.jpg)](https://rhythermdemo.netlify.app/)
-
-## Additional work
-
-[Wick n’ Ore](https://github.com/22muppasa/Wick-n-Ore) explores parallax in a restaurant concept. [XPerience Coding](https://xperiencecode.netlify.app/) brings education programs and consulting together on the same site.
+[![Wick n’ Ore website](assets/wick.jpg)](https://wick-n-ore-five.vercel.app/)

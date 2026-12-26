@@ -10,11 +10,13 @@ I’m **Sashank**, a computer science student at the University of Illinois Urba
 | --- | --- |
 | **[QueueForge](https://github.com/22muppasa/queueforge)** · A worker died after writing its result. [Two executions left one durable effect](https://github.com/22muppasa/queueforge/blob/main/evidence/recovery-proof.md) in the recovery test. | **[Stellar Aerospace](https://stellaraero.netlify.app/)** · Launch footage and large typography introduce a mission, with navigation to milestones and future projects. |
 | **[CampusIndex](https://github.com/22muppasa/CampusIndex)** · Java 21 search with BM25 and typo correction. [1.956 ms p95](https://github.com/22muppasa/CampusIndex/blob/main/benchmarks/latest.md) for warm loopback HTTP on 50,000 synthetic documents. | **[The Brew Barn](https://thebrewbarn.netlify.app/)** · A BPA storefront concept with a [React menu, cart and rewards flow](https://github.com/22muppasa/BrewBarnBPA2025). |
-| **[GlucoGuard](GlucoGuard.md)** · React, FastAPI and a neural classifier. [Try a synthetic decision threshold](https://22muppasa.github.io/smportfolio/#glucoguard). Educational prototype, private source. | **[NECS 2026](https://necs2026.netlify.app/)** · Esports event simulation with team pages, schedules and replay navigation. |
+| **[GlucoGuard](https://github.com/22muppasa/GlucoGuard-ML)** · FastAPI and a neural classifier with fold-local preprocessing. [Try a synthetic decision threshold](https://22muppasa.github.io/smportfolio/#glucoguard). [Model notes](GlucoGuard.md). | **[NECS 2026](https://necs2026.netlify.app/)** · Esports event simulation with team pages, schedules and replay navigation. |
 
 [<img src="assets/stellaraero.jpg" width="49%" alt="Stellar Aerospace website">](https://stellaraero.netlify.app/) [<img src="assets/thebrewbarn.jpg" width="49%" alt="The Brew Barn storefront">](https://thebrewbarn.netlify.app/)
 
-## Applied ML & product engineering
+## Backend, ML & product engineering
+
+- **[LifeOS Boards](https://github.com/22muppasa/LifeOS-Boards)** · A standalone FastAPI and SQLite service for custom trackers. [Tests](https://github.com/22muppasa/LifeOS-Boards/blob/main/test_app.py) cover owner isolation, field validation and cursor pagination.
 
 - **[Disaster Tweet Triage](https://github.com/22muppasa/DisasterTweetAnalyzer)** · A simulated review queue with text classification, priority scoring and a Leaflet map. [Model limitations](https://github.com/22muppasa/DisasterTweetAnalyzer/blob/main/MODEL.md).
 - **[Babel](https://github.com/22muppasa/babel)** · Browser audio capture, Django REST, server-side Whisper transcription and external translation and speech synthesis.
