@@ -10,7 +10,7 @@ I’m **Sashank**, a computer science student at the University of Illinois Urba
 | --- | --- |
 | **[QueueForge](https://github.com/22muppasa/queueforge)** · A worker died after writing its result. [Two executions left one durable effect](https://github.com/22muppasa/queueforge/blob/main/evidence/recovery-proof.md) in the recovery test. | **[Stellar Aerospace](https://stellaraero.netlify.app/)** · Launch footage and large typography introduce a mission, with navigation to milestones and future projects. |
 | **[CampusIndex](https://github.com/22muppasa/CampusIndex)** · Java 21 search with BM25 and typo correction. [1.956 ms p95](https://github.com/22muppasa/CampusIndex/blob/main/benchmarks/latest.md) for warm loopback HTTP on 50,000 synthetic documents. | **[The Brew Barn](https://thebrewbarn.netlify.app/)** · A BPA storefront concept with a [React menu, cart and rewards flow](https://github.com/22muppasa/BrewBarnBPA2025). |
-| **[GlucoGuard](https://github.com/22muppasa/GlucoGuard-ML)** · FastAPI and a neural classifier with fold-local preprocessing. [Try a synthetic decision threshold](https://22muppasa.github.io/smportfolio/#glucoguard). [Model notes](GlucoGuard.md). | **[NECS 2026](https://necs2026.netlify.app/)** · Esports event simulation with team pages, schedules and replay navigation. |
+| **[GlucoGuard](https://github.com/22muppasa/GlucoGuard-ML)** · A neural classifier trained from a 100,000-row CSV and served with FastAPI. [Explore precision and recall](https://22muppasa.github.io/smportfolio/#glucoguard). [Model notes](GlucoGuard.md). | **[NECS 2026](https://necs2026.netlify.app/)** · Esports event simulation with team pages, schedules and replay navigation. |
 
 [<img src="assets/stellaraero.jpg" width="49%" alt="Stellar Aerospace website">](https://stellaraero.netlify.app/) [<img src="assets/thebrewbarn.jpg" width="49%" alt="The Brew Barn storefront">](https://thebrewbarn.netlify.app/)
 
@@ -26,7 +26,7 @@ I’m **Sashank**, a computer science student at the University of Illinois Urba
 
 ## Engineering notes
 
-[Why accepted jobs can outpace completed jobs](https://22muppasa.github.io/smportfolio/#queueforge) · [How CampusIndex ranks results](https://github.com/22muppasa/CampusIndex/blob/main/docs/ALGORITHMS.md) · [Where data leakage can enter a model search](GlucoGuard.md)
+[Why accepted jobs can outpace completed jobs](https://22muppasa.github.io/smportfolio/#queueforge) · [How CampusIndex ranks results](https://github.com/22muppasa/CampusIndex/blob/main/docs/ALGORITHMS.md) · [How I evaluated GlucoGuard](GlucoGuard.md)
 
 I’m exploring scheduling and recovery for agent workloads and local model serving. Outside my projects, I’ve led four coding camps for more than 50 students.
 
