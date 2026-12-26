@@ -22,14 +22,8 @@ These are public interface previews. The walkthroughs focus on design decisions 
 
 [![NECS 2026 home page](assets/necs2026.jpg)](https://necs2026.netlify.app/)
 
-## [Workflow Whisperer](https://workflowwhisperer.netlify.app/)
-
-**Collaboration · Product concept** · A sample digest sits beside the headline. It shows what a team summary could look like before asking a visitor to explore the workflow.
-
-[![Workflow Whisperer home page](assets/workflowwhisperer.jpg)](https://workflowwhisperer.netlify.app/)
-
-## [Wick n’ Ore](https://wick-n-ore-five.vercel.app/)
+## [Wick n’ Ore](https://22muppasa.github.io/Wick-n-Ore/)
 
 **Hospitality · Restaurant concept** · The menu, carryout and reservation paths sit above the photography. Scroll parallax and text animation introduce the venue. [View the React implementation](https://github.com/22muppasa/Wick-n-Ore).
 
-[![Wick n’ Ore website](assets/wick.jpg)](https://wick-n-ore-five.vercel.app/)
+[![Wick n’ Ore website](assets/wick.jpg)](https://22muppasa.github.io/Wick-n-Ore/)
