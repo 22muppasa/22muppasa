@@ -2,7 +2,13 @@
 
 [Portfolio](https://22muppasa.github.io/smportfolio/) · [GitHub profile](https://github.com/22muppasa)
 
-These are public interface previews. The walkthroughs focus on design decisions and prototype flows.
+## [XPerience Coding](https://22muppasa.github.io/smportfolio/#xperience)
+
+**Camp operations · Product design** · I led four coding camps for 50+ students and built tools for enrollment, messaging and student projects. Instructors look up a roster by program. A parent who has children in different camps needs a gallery organized by child.
+
+[<img src="assets/camp-staff.png" width="49%" alt="Staff view lists Maya and the sharing control for Orbit Lab">](https://22muppasa.github.io/smportfolio/#xperience) [<img src="assets/camp-family.png" width="49%" alt="Family view shows Orbit Lab under Maya’s projects">](https://22muppasa.github.io/smportfolio/#xperience)
+
+[Try the workflow](https://22muppasa.github.io/smportfolio/#xperience) with fictional records. In Staff, unshare Orbit Lab, then switch to Family. Maya’s gallery changes while the instructor keeps the project on the roster. This illustration runs in your browser, separate from the [camp platform](https://xperiencecode.netlify.app/).
 
 ## [Stellar Aerospace](https://stellaraero.netlify.app/)
 
@@ -18,12 +24,12 @@ These are public interface previews. The walkthroughs focus on design decisions 
 
 ## [NECS 2026](https://necs2026.netlify.app/)
 
-**Esports · Event simulation** · Tournament graphics use gold on black. Teams, players, schedules and replays have separate entrances so a visitor can follow a team or look up a match.
+**Esports · Event simulation** · The homepage changes with the tournament. Once the event ends in Nashville, visitors see an archive link in place of the countdown. Old ticket links now lead to [six simulated match summaries](https://necs2026.netlify.app/replays).
 
 [![NECS 2026 home page](assets/necs2026.jpg)](https://necs2026.netlify.app/)
 
 ## [Wick n’ Ore](https://22muppasa.github.io/Wick-n-Ore/)
 
-**Hospitality · Restaurant concept** · The menu, carryout and reservation paths sit above the photography. Scroll parallax and text animation introduce the venue. [View the React implementation](https://github.com/22muppasa/Wick-n-Ore).
+**Hospitality · Restaurant concept** · The mobile layout once extended 166 pixels beyond a 390-pixel screen. I made the grid responsive and gave menus, carryout and reservations separate destinations. Escape closes the navigation and returns focus to its button. [View the React implementation](https://github.com/22muppasa/Wick-n-Ore) or [run the layout checks](https://github.com/22muppasa/Wick-n-Ore/blob/main/check_layout.py).
 
 [![Wick n’ Ore website](assets/wick.jpg)](https://22muppasa.github.io/Wick-n-Ore/)
