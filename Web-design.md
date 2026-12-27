@@ -27,9 +27,3 @@ These are public interface previews. The walkthroughs focus on design decisions 
 **Hospitality · Restaurant concept** · The menu, carryout and reservation paths sit above the photography. Scroll parallax and text animation introduce the venue. [View the React implementation](https://github.com/22muppasa/Wick-n-Ore).
 
 [![Wick n’ Ore website](assets/wick.jpg)](https://22muppasa.github.io/Wick-n-Ore/)
-
-## [CS Club particle field](https://22muppasa.github.io/smportfolio/field/)
-
-**Interaction design · Canvas 2D** · Adjust the number of points or pause a frame to inspect the network. The live counter compares actual distance checks with the full set of pairs. [Source and correctness tests](https://github.com/22muppasa/cs-club-particle-landing).
-
-[![CS Club particle field with motion and density controls](https://22muppasa.github.io/smportfolio/images/field.jpg)](https://22muppasa.github.io/smportfolio/field/)

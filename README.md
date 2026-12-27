@@ -32,7 +32,6 @@ I’m **Sashank**, a computer science student at the University of Illinois Urba
 - **[What’s the Move?](https://github.com/22muppasa/wtm)** · An Expo prototype with local data. [Ranking tests](https://github.com/22muppasa/wtm/blob/main/tests/engine.test.ts) explore what happens when one person dislikes a group’s favorite activity.
 - **[Wick n’ Ore](https://github.com/22muppasa/Wick-n-Ore)** · Restaurant concept for XPerience consulting, with scroll parallax and Framer Motion. [More design work](Web-design.md).
 
-- **[CS Club particle field](https://github.com/22muppasa/cs-club-particle-landing)** · [Change the particle density](https://22muppasa.github.io/smportfolio/field/) and watch a spatial grid narrow the search for neighboring points. Tests compare every connection with brute force.
 - **[stockAI](https://github.com/22muppasa/stockAI)** · Walk-forward evaluation in Python. On 406 historical forecasts, carrying the last close forward gave a slightly smaller error than a linear model. [Reproduce the comparison](https://github.com/22muppasa/stockAI#reproduce-the-result).
 
 ## Engineering notes
