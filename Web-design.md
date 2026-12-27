@@ -18,7 +18,7 @@
 
 ## [The Brew Barn](https://thebrewbarn.netlify.app/)
 
-**BPA · Storefront concept** · A warm, full-bleed coffee image introduces the brand. The menu and rewards paths sit together so returning visitors can skip straight to their next task.
+**BPA · Storefront concept** · When the database went offline, visitors could see a filter bar without any products. I bundled the catalog with the interface and kept the cart in the browser. [Customize a drink](https://thebrewbarn.netlify.app/menu), add another size and refresh the cart. Each variation keeps its own price and quantity. [See the browser checks](https://github.com/22muppasa/BrewBarnBPA2025/blob/main/check_store.py).
 
 [![The Brew Barn home page](assets/thebrewbarn.jpg)](https://thebrewbarn.netlify.app/)
 
