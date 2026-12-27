@@ -6,6 +6,8 @@ I’m **Sashank**, a computer science student at the University of Illinois Urba
 
 ## Selected work
 
+**[RelayGate](https://github.com/22muppasa/RelayGate) · Go inference gateway** — [Run a four-step outage demo](https://github.com/22muppasa/RelayGate#run-the-demo) to see a failed backend, an exact cache hit and a streamed response. A [36-case experiment](https://github.com/22muppasa/RelayGate/blob/main/benchmarks/README.md) shows why two nearly identical prompts can need opposite answers.
+
 | Software engineering | Web & product design |
 | --- | --- |
 | **[QueueForge](https://github.com/22muppasa/queueforge)** · A PostgreSQL job queue with [approval checkpoints](https://github.com/22muppasa/queueforge/blob/main/docs/workflows.md). [Two executions left one durable effect](https://github.com/22muppasa/queueforge/blob/main/evidence/recovery-proof.md) after a worker crash. | **[Stellar Aerospace](https://stellaraero.netlify.app/)** · Launch footage and large typography introduce a mission, with navigation to milestones and future projects. |
@@ -36,7 +38,7 @@ I’m **Sashank**, a computer science student at the University of Illinois Urba
 
 [Replaying an approved workflow](https://github.com/22muppasa/queueforge/blob/main/evidence/workflow-history.json) · [What changes without lab measurements](https://github.com/22muppasa/GlucoGuard-ML#how-much-do-the-lab-measurements-matter) · [Grayscale ResNet18 and Grad-CAM](Projects.md#ct-image-classification)
 
-**Systems** · TypeScript, Node.js, PostgreSQL, Java, Docker
+**Systems** · Go, TypeScript, Node.js, PostgreSQL, Java, Docker
 
 **Data** · Python, scikit-learn, Whisper, FastAPI
 
