@@ -18,9 +18,9 @@ I’m **Sashank**, a computer science student at the University of Illinois Urba
 
 ## Experience & recognition
 
-- **XPerience Coding · President of Business** — Built a TypeScript operations platform for accounts, camp administration, messaging and project tracking. Led four camps for 50+ students and advised local businesses on web design.
+- **[XPerience Coding](https://22muppasa.github.io/smportfolio/#xperience) · President of Business** — Built a TypeScript operations platform for accounts, camp administration, messaging and project tracking. Led four camps for 50+ students and advised local businesses on web design.
 - **[CLAIRE · Robotics](Projects.md#claire)** — Patient and operator interfaces, voice commands and robot navigation. The team placed in the national top 100 of Samsung Solve for Tomorrow and received a $10,500 award.
-- **Business Professionals of America** — Top 10 national finalist in UI/UX Design in 2025. [Explore four website concepts](Web-design.md).
+- **Business Professionals of America** — Top 10 national finalist in UI/UX Design in 2025. [Explore the design gallery](Web-design.md).
 
 ## Backend, ML & product engineering
 
@@ -31,6 +31,9 @@ I’m **Sashank**, a computer science student at the University of Illinois Urba
 - **[RecipeRecommender](https://github.com/22muppasa/RecipeRecommender)** · Progressive dataset ingestion and weighted ingredient search in Flask and React. [Warm search benchmark](https://github.com/22muppasa/RecipeRecommender/blob/main/backend/benchmark_search.py).
 - **[What’s the Move?](https://github.com/22muppasa/wtm)** · An Expo prototype with local data. [Ranking tests](https://github.com/22muppasa/wtm/blob/main/tests/engine.test.ts) explore what happens when one person dislikes a group’s favorite activity.
 - **[Wick n’ Ore](https://github.com/22muppasa/Wick-n-Ore)** · Restaurant concept for XPerience consulting, with scroll parallax and Framer Motion. [More design work](Web-design.md).
+
+- **[CS Club particle field](https://github.com/22muppasa/cs-club-particle-landing)** · [Change the particle density](https://22muppasa.github.io/smportfolio/field/) and watch a spatial grid narrow the search for neighboring points. Tests compare every connection with brute force.
+- **[stockAI](https://github.com/22muppasa/stockAI)** · Walk-forward evaluation in Python. On 406 historical forecasts, carrying the last close forward gave a slightly smaller error than a linear model. [Reproduce the comparison](https://github.com/22muppasa/stockAI#reproduce-the-result).
 
 ## Engineering notes
 
