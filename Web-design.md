@@ -22,12 +22,6 @@
 
 [![The Brew Barn home page](assets/thebrewbarn.jpg)](https://thebrewbarn.netlify.app/)
 
-## [NECS 2026](https://necs2026.netlify.app/)
-
-**Esports · Event simulation** · The homepage changes with the tournament. Once the event ends in Nashville, visitors see an archive link in place of the countdown. Old ticket links now lead to [six simulated match summaries](https://necs2026.netlify.app/replays).
-
-[![NECS 2026 home page](assets/necs2026.jpg)](https://necs2026.netlify.app/)
-
 ## [Wick n’ Ore](https://22muppasa.github.io/Wick-n-Ore/)
 
 **Hospitality · Restaurant concept** · The mobile layout once extended 166 pixels beyond a 390-pixel screen. I made the grid responsive and gave menus, carryout and reservations separate destinations. Escape closes the navigation and returns focus to its button. [View the React implementation](https://github.com/22muppasa/Wick-n-Ore) or [run the layout checks](https://github.com/22muppasa/Wick-n-Ore/blob/main/check_layout.py).
